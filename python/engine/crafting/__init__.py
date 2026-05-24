@@ -1,0 +1,1 @@
+# This file marks the crafting directory as a package.

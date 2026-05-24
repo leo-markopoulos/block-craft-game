@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>Block Craft — Voxel Sandbox</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="hud">
+    <div id="crosshair"></div>
+
+    <div id="hotbar">
+      <div class="slot" data-slot="0"><div class="swatch" data-block="grass"></div><span class="num">1</span></div>
+      <div class="slot" data-slot="1"><div class="swatch" data-block="dirt"></div><span class="num">2</span></div>
+      <div class="slot" data-slot="2"><div class="swatch" data-block="stone"></div><span class="num">3</span></div>
+      <div class="slot" data-slot="3"><div class="swatch" data-block="sand"></div><span class="num">4</span></div>
+      <div class="slot" data-slot="4"><div class="swatch" data-block="wood"></div><span class="num">5</span></div>
+      <div class="slot" data-slot="5"><div class="swatch" data-block="leaves"></div><span class="num">6</span></div>
+      <div class="slot" data-slot="6"><div class="swatch" data-block="glass"></div><span class="num">7</span></div>
+      <div class="slot" data-slot="7"><div class="swatch" data-block="water"></div><span class="num">8</span></div>
+      <div class="slot" data-slot="8"><div class="swatch" data-block="torch"></div><span class="num">9</span></div>
+    </div>
+
+    <div id="stats"><span id="fps">0</span> fps · <span id="pos">0, 0, 0</span></div>
+  </div>
+
+  <div id="start-screen">
+    <div class="card">
+      <h1>Block Craft</h1>
+      <p class="tagline">A browser voxel sandbox</p>
+      <button id="play-btn">Click to Play</button>
+      <div class="controls">
+        <h3>Controls</h3>
+        <ul>
+          <li><b>WASD</b> — Move</li>
+          <li><b>Mouse</b> — Look</li>
+          <li><b>Space</b> — Jump</li>
+          <li><b>Shift</b> — Sprint</li>
+          <li><b>Left Click</b> — Break block</li>
+          <li><b>Right Click</b> — Place block</li>
+          <li><b>1–9</b> — Select block</li>
+          <li><b>Scroll</b> — Cycle hotbar</li>
+          <li><b>F</b> — Toggle fly mode</li>
+          <li><b>Esc</b> — Release mouse</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

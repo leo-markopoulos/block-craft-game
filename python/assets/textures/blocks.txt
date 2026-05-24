@@ -1,0 +1,9 @@
+grass
+dirt
+stone
+sand
+water
+wood
+leaves
+glass
+torch
